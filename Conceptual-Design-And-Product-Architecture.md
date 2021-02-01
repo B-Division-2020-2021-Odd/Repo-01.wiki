@@ -10,3 +10,5 @@
 |2|Stop dispensing the sanitizer when the hands are removed away from the nozzle|
 |3|Should show when the level of sanitizer is low|
 |4|Should indicate after dispensing the sanitizer|
+
+![](C:\Users\truea\Pictures\Screenshots)
