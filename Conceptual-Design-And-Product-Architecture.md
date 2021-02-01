@@ -13,6 +13,6 @@
 
 
 ## 2.2 Function Tree
-![Screenshot (3)](https://user-images.githubusercontent.com/77371471/106447136-22bc1680-64a7-11eb-93e1-e6ee7fc0a70f.png)
+![Screenshot (4)](https://user-images.githubusercontent.com/77371471/106450772-a4ae3e80-64ab-11eb-9870-1ee0be427dbb.png)
 
 
