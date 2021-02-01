@@ -11,4 +11,3 @@
 |3|Should show when the level of sanitizer is low|
 |4|Should indicate after dispensing the sanitizer|
 
-!![IMg2](C:\Users\truea\Pictures\Screenshots)
