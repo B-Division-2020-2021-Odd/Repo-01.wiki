@@ -14,4 +14,3 @@
 
 ## 2.2 Function Tree
 
-![](https://user-images.githubusercontent.com/77371471/106446654-82fe8880-64a6-11eb-9826-bd828bcb28ca.png)
