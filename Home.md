@@ -1,1 +1,6 @@
-Welcome to the Repo-01 wiki!
+# SUB SYSTEM 1
+
+* Storage and dispensing
+* Sensing
+* Indicating
+* Final 
